@@ -6,7 +6,7 @@
     <title>Login</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #0015ff 0%, #00e6ff 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
         .login-container { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); width: 100%; max-width: 400px; }
         h1 { text-align: center; color: #333; margin-bottom: 30px; }
         .form-group { margin-bottom: 20px; }
@@ -23,11 +23,6 @@
     <div class="login-container">
         <h1>Login</h1>
         
-        <div class="info">
-            <strong>Teste:</strong><br>
-            Usuário: admin | Senha: 123<br>
-            Usuário: prof | Senha: qwer
-        </div>
 
         @if ($errors->any())
             <div class="error">{{ $errors->first('login') }}</div>
