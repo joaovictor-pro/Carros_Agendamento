@@ -20,53 +20,59 @@ class DatabaseSeeder extends Seeder
         ]);
 
         User::create([
-            'name' => 'Professor',
-            'login' => 'prof',
+            'name' => 'Atendente',
+            'login' => 'atendente',
             'password' => 'qwer',
         ]);
 
-        // Equipamentos
-        $notebook = Equipamento::create([
-            'nome' => 'Notebook Dell Latitude',
-            'descricao' => 'Processador i5, 8GB RAM, Etiqueta #001',
+        Equipamento::create([
+            'nome' => 'Onix LT',
+            'marca' => 'Chevrolet',
+            'modelo' => 'Onix LT',
+            'placa' => 'ABC1D23',
+            'ano' => 2022,
             'status' => 'Disponível',
+            'descricao' => 'Carro utilitário compacto em excelente estado',
         ]);
 
-        $projetor = Equipamento::create([
-            'nome' => 'Projetor Epson PowerLite',
-            'descricao' => 'Cabo HDMI e Controle Remoto inclusos',
-            'status' => 'Emprestado',
+        Equipamento::create([
+            'nome' => 'HB20 Comfort',
+            'marca' => 'Hyundai',
+            'modelo' => 'HB20 Comfort',
+            'placa' => 'DEF4E56',
+            'ano' => 2021,
+            'status' => 'Agendado',
+            'descricao' => 'Hatchback confortável e econômico',
         ]);
 
-        $arduino = Equipamento::create([
-            'nome' => 'Kit Arduino Uno R3',
-            'descricao' => 'Acompanha protoboard e jumpers',
+        Equipamento::create([
+            'nome' => 'Renegade Sport',
+            'marca' => 'Jeep',
+            'modelo' => 'Renegade Sport',
+            'placa' => 'GHI7F89',
+            'ano' => 2023,
             'status' => 'Disponível',
+            'descricao' => 'SUV compacto com tração 4x4',
         ]);
 
-        $osciloscopio = Equipamento::create([
-            'nome' => 'Osciloscópio Digital',
-            'descricao' => 'Modelo 2 Canais 100MHz',
-            'status' => 'Emprestado',
+        Equipamento::create([
+            'nome' => 'Mobi Like',
+            'marca' => 'Fiat',
+            'modelo' => 'Mobi Like',
+            'placa' => 'JKL2G34',
+            'ano' => 2020,
+            'status' => 'Agendado',
+            'descricao' => 'Carro econômico e prático',
         ]);
 
-        $camera = Equipamento::create([
-            'nome' => 'Câmera Canon DSLR',
-            'descricao' => 'Lente 50mm, Bateria extra',
+        Equipamento::create([
+            'nome' => 'Corolla XEi',
+            'marca' => 'Toyota',
+            'modelo' => 'Corolla XEi',
+            'placa' => 'MNO9H87',
+            'ano' => 2022,
             'status' => 'Disponível',
-        ]);
-
-        // Criar empréstimos para os equipamentos emprestados
-        Emprestimo::create([
-            'equipamento_id' => $projetor->id,
-            'nome_requerente' => 'João Silva',
-            'data_emprestimo' => Carbon::now()->subDays(2),
-        ]);
-
-        Emprestimo::create([
-            'equipamento_id' => $osciloscopio->id,
-            'nome_requerente' => 'Maria Santos',
-            'data_emprestimo' => Carbon::now()->subDays(1),
+            'descricao' => 'Sedan confiável e espaçoso',
         ]);
     }
 }
